@@ -1,0 +1,16 @@
+# PatentPilot AI — Python dependencies
+# Compatible with Streamlit Cloud and local Python 3.11+
+#
+# Install: pip install -r requirements.txt
+
+# ── Web Framework ─────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── HTTP Client (TinyFish API calls) ─────────────────────────────────────────
+requests>=2.31.0
+
+# ── AI / LLM (similarity + risk analysis) ────────────────────────────────────
+openai>=1.30.0
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0
